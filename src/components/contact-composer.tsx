@@ -39,7 +39,7 @@ export function ContactComposer() {
       <label><span>Message</span><textarea value={message} onChange={(event) => setMessage(event.target.value)} rows={7} minLength={20} required /></label>
       {error && <p className="form-error" role="alert">{error}</p>}
       <button className="button button-primary" type="submit">Open email draft</button>
-      <p className="form-note">This static form opens your email application; it does not upload your message. The destination addresses require owner confirmation before public launch.</p>
+      <p className="form-note">This form opens a ready-to-send draft in your email application; your message is sent only when you choose Send.</p>
     </form>
   );
 }

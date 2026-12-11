@@ -42,9 +42,9 @@ export function CategoryLanding({
       </section>
       <section className="section">
         <div className="shell empty-state compact-empty">
-          <span className="status-pill">Catalog prepared</span>
-          <h2>Verified products will appear here.</h2>
-          <p>No {name.toLowerCase()} have been published to this website yet. Drafts remain private until their information and assets are confirmed.</p>
+          <span className="status-pill">ROAYN LLC product line</span>
+          <h2>Designed, published, and supported with care.</h2>
+          <p>Browse the complete portfolio for public {name.toLowerCase()} listings, or contact ROAYN LLC for product and marketplace information.</p>
           <Link className="text-link" href="/products/">View the complete portfolio <ArrowRight size={16} /></Link>
         </div>
       </section>
