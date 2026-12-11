@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { AppWindow, ArrowRight, Boxes, Brush, Check, CircleGauge, Cpu, Layers3, Palette, ShieldCheck, Sparkles, Watch } from "lucide-react";
 import { ContactCta, Eyebrow, SectionHeading } from "@/components/ui";
+import companyBanner from "./roayn-llc-banner.jpg";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
@@ -49,16 +51,13 @@ export default function Home() {
               <span><Check aria-hidden="true" /> Global outlook</span>
             </div>
           </div>
-          <div className="hero-art" aria-label="Abstract composition representing the ROAYN product ecosystem">
-            <div className="art-shell">
-              <div className="art-topline"><span>ROAYN / DIGITAL ECOSYSTEM</span><span>01 — 04</span></div>
-              <div className="art-core"><div className="core-ring ring-one" /><div className="core-ring ring-two" /><div className="core-mark">R</div></div>
-              <div className="art-metric metric-a"><AppWindow /><span>Mobile</span></div>
-              <div className="art-metric metric-b"><Brush /><span>Creative</span></div>
-              <div className="art-metric metric-c"><Watch /><span>Wearable</span></div>
-              <div className="art-footer"><span>Technology</span><span>Creativity</span><span>Experience</span></div>
-            </div>
-          </div>
+          <Image
+            className="hero-art"
+            src={companyBanner}
+            alt="ROAYN LLC — Mobile and TV apps, digital products"
+            loading="eager"
+            fetchPriority="high"
+          />
         </div>
         <div className="shell hero-footnote"><span>Creating Digital Experiences That Inspire.</span><span>Scroll to explore <span aria-hidden="true">↓</span></span></div>
       </section>
