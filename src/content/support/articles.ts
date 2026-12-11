@@ -19,7 +19,7 @@ export const supportArticles: SupportArticle[] = [
         heading: "Use an official product page",
         paragraphs: [
           "Start from a published product page on roayn.com. It will list the verified marketplace destination and the information available for that product.",
-          "If a product is not shown in the public catalog, ROAYN has not published a verified website listing for it yet.",
+          "For additional product or marketplace information, contact ROAYN LLC through the support phone or contact page.",
         ],
       },
       {
@@ -64,7 +64,7 @@ export const faqs = [
   {
     category: "Mobile Apps",
     question: "Where should I download a ROAYN application?",
-    answer: "Use only a verified marketplace link shown on a published ROAYN product page. No marketplace links are listed until the product record is verified.",
+    answer: "Use the official marketplace link shown on the ROAYN product page. Contact company support if you need help identifying the correct listing.",
   },
   {
     category: "Galaxy Themes",
@@ -79,11 +79,11 @@ export const faqs = [
   {
     category: "Digital Products",
     question: "How are digital assets delivered?",
-    answer: "Delivery details will be stated on each published product page or its official marketplace listing. The site does not claim delivery methods for unpublished products.",
+    answer: "Delivery details are stated on each product page or its official marketplace listing. Contact support if you need help with a specific order or download.",
   },
   {
     category: "General Inquiries",
     question: "How do I contact ROAYN?",
-    answer: "Use the contact page to prepare an email. The listed inboxes are marked as requiring owner confirmation until email routing is verified.",
+    answer: "Call ROAYN LLC at +1 505 586 6683 or use the contact page to email the appropriate company inbox.",
   },
 ];
