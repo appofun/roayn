@@ -5,6 +5,14 @@ import { ContactCta, Eyebrow, SectionHeading } from "@/components/ui";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
+const websiteData = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "ROAYN LLC",
+  alternateName: "ROAYN",
+  url: "https://roayn.com/",
+};
+
 const categories = [
   { title: "Mobile Applications", text: "Purposeful Android experiences designed around clarity, utility, and thoughtful interaction.", href: "/categories/apps/", icon: AppWindow },
   { title: "Software & Utilities", text: "Focused tools that make everyday digital tasks simpler and more dependable.", href: "/products/?category=Software+Utilities", icon: Boxes },
@@ -21,6 +29,7 @@ const principles = [
 export default function Home() {
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteData) }} />
       <section className="home-hero">
         <div className="hero-grid" aria-hidden="true" />
         <div className="orb hero-orb-a" aria-hidden="true" />
@@ -28,8 +37,8 @@ export default function Home() {
         <div className="shell home-hero-layout">
           <div className="hero-copy">
             <Eyebrow>Product-focused technology</Eyebrow>
-            <h1>Building digital experiences <span>for tomorrow.</span></h1>
-            <p>ROAYN creates innovative mobile applications, digital products, and personalized technology experiences designed to inspire users around the world.</p>
+            <h1>ROAYN LLC builds <span>digital experiences.</span></h1>
+            <p>We develop Android apps, software utilities, Galaxy Themes, watch faces, and original digital assets.</p>
             <div className="button-row hero-actions">
               <Link className="button button-primary" href="/products/">Explore our products <ArrowRight size={17} /></Link>
               <Link className="button button-secondary" href="/about/">Discover ROAYN</Link>

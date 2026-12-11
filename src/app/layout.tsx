@@ -9,17 +9,20 @@ import "./globals.css";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 
+const siteTitle = "ROAYN LLC | Android Apps, Software & Digital Products";
+const siteDescription = "ROAYN LLC develops Android apps, software utilities, Galaxy Themes, watch faces, and digital assets. Explore our product portfolio and support.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://roayn.com"),
-  title: { default: "ROAYN — Building Digital Experiences for Tomorrow", template: "%s | ROAYN" },
-  description: "ROAYN creates original mobile applications, software, personalization products, and digital experiences.",
-  applicationName: "ROAYN",
+  title: { default: siteTitle, template: "%s | ROAYN LLC" },
+  description: siteDescription,
+  applicationName: "ROAYN LLC",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    siteName: "ROAYN",
-    title: "ROAYN — Building Digital Experiences for Tomorrow",
-    description: "Original mobile applications, software, personalization products, and digital experiences.",
+    siteName: "ROAYN LLC",
+    title: siteTitle,
+    description: siteDescription,
     url: "https://roayn.com",
     images: [{ url: "/images/og-roayn.png", width: 1200, height: 630, alt: "ROAYN — Creating Digital Experiences That Inspire" }],
   },
@@ -37,7 +40,8 @@ export const viewport: Viewport = {
 const organizationData = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "ROAYN",
+  name: "ROAYN LLC",
+  alternateName: "ROAYN",
   legalName: "ROAYN LLC",
   url: "https://roayn.com",
   logo: "https://roayn.com/logos/roayn-mark.svg",
