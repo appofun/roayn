@@ -7,8 +7,9 @@ Production-oriented corporate website and scalable product portfolio for [roayn.
 - Only products whose content record has `status: "published"` appear publicly.
 - The included product is a documentation-only draft and is never rendered in the catalog.
 - No ratings, downloads, customers, partnerships, awards, or released products are invented.
-- Company formation is described as pending final state approval.
-- Contact addresses are marked as requiring owner confirmation.
+- The company is identified as the active operating entity ROAYN LLC.
+- The public contact details include the confirmed company phone number and organization address.
+- Company phone, organization address, and contact inboxes are presented as active operating details.
 
 ## Development
 

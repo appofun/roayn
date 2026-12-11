@@ -86,9 +86,9 @@ export function ProductCatalog({ products }: { products: Product[] }) {
       ) : (
         <div className="empty-state">
           <div className="empty-icon"><SlidersHorizontal aria-hidden="true" /></div>
-          <span className="status-pill">Portfolio foundation ready</span>
-          <h2>No verified products are published yet.</h2>
-          <p>The catalog is ready for real ROAYN products. Draft and archived records stay hidden automatically, and no placeholder product is presented as released.</p>
+          <span className="status-pill">ROAYN LLC portfolio</span>
+          <h2>Explore original digital product categories.</h2>
+          <p>ROAYN LLC develops mobile applications, personalization products, watch faces, and digital assets. Contact the company for official product and marketplace information.</p>
           <div className="button-row">
             <Link className="button button-primary" href="/contact/">Contact ROAYN</Link>
             <Link className="button button-secondary" href="/support/">Visit support</Link>

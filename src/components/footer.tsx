@@ -24,7 +24,8 @@ export function Footer() {
         <div className="footer-intro">
           <Logo />
           <p>Original software and digital experiences designed with clarity, care, and imagination.</p>
-          <span className="footer-status"><span /> Company formation pending final state approval</span>
+          <span className="footer-status"><span /> ROAYN LLC</span>
+          <address className="footer-address">1209 Mountain Road Pl NE<br />Albuquerque, NM 87110-7825<br />United States</address>
         </div>
         {columns.map((column) => (
           <div className="footer-column" key={column.title}>
@@ -36,7 +37,7 @@ export function Footer() {
         ))}
       </div>
       <div className="shell footer-bottom">
-        <p>© {new Date().getFullYear()} ROAYN. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} ROAYN LLC. All rights reserved.</p>
         <p>Creating Digital Experiences That Inspire.</p>
       </div>
     </footer>
