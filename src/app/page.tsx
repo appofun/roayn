@@ -30,13 +30,20 @@ const principles = [
 
 export default function Home() {
   return (
-    <main>
+    <main className="home-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteData) }} />
+      <Image
+        className="home-banner"
+        src={companyBanner}
+        alt="ROAYN LLC — Mobile and TV apps, digital products"
+        loading="eager"
+        fetchPriority="high"
+      />
       <section className="home-hero">
         <div className="hero-grid" aria-hidden="true" />
         <div className="orb hero-orb-a" aria-hidden="true" />
         <div className="orb hero-orb-b" aria-hidden="true" />
-        <div className="shell home-hero-layout">
+        <div className="shell home-hero-content">
           <div className="hero-copy">
             <Eyebrow>Product-focused technology</Eyebrow>
             <h1>ROAYN LLC builds <span>digital experiences.</span></h1>
@@ -51,13 +58,6 @@ export default function Home() {
               <span><Check aria-hidden="true" /> Global outlook</span>
             </div>
           </div>
-          <Image
-            className="hero-art"
-            src={companyBanner}
-            alt="ROAYN LLC — Mobile and TV apps, digital products"
-            loading="eager"
-            fetchPriority="high"
-          />
         </div>
         <div className="shell hero-footnote"><span>Creating Digital Experiences That Inspire.</span><span>Scroll to explore <span aria-hidden="true">↓</span></span></div>
       </section>
