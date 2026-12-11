@@ -38,9 +38,33 @@ const organizationData = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "ROAYN",
+  legalName: "ROAYN LLC",
   url: "https://roayn.com",
   logo: "https://roayn.com/logos/roayn-mark.svg",
-  description: "A product-focused technology brand creating original software and digital experiences.",
+  telephone: "+15055866683",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "1209 Mountain Road Pl NE",
+    addressLocality: "Albuquerque",
+    addressRegion: "NM",
+    postalCode: "87110-7825",
+    addressCountry: "US",
+  },
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      telephone: "+15055866683",
+      email: "support@roayn.com",
+    },
+    {
+      "@type": "ContactPoint",
+      contactType: "general inquiries",
+      telephone: "+15055866683",
+      email: "contact@roayn.com",
+    },
+  ],
+  description: "ROAYN LLC creates original software, mobile applications, personalization products, and digital experiences.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

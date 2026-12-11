@@ -71,17 +71,17 @@ export default function Home() {
 
       <section className="section section-muted featured-section">
         <div className="shell">
-          <div className="featured-heading"><SectionHeading eyebrow="Featured products" title="The portfolio starts with proof, not placeholders." copy="Only verified, published products appear publicly. The portfolio is ready; releases will be added with authentic assets and official marketplace links." /><Link className="text-link" href="/products/">Open portfolio <ArrowRight size={16} /></Link></div>
+          <div className="featured-heading"><SectionHeading eyebrow="Product portfolio" title="Original products, clearly presented." copy="ROAYN LLC develops mobile applications, Galaxy Themes, watch faces, wallpapers, digital assets, and practical software utilities." /><Link className="text-link" href="/products/">Open portfolio <ArrowRight size={16} /></Link></div>
           <div className="featured-empty">
             <div className="featured-visual" aria-hidden="true"><div /><div /><div /><Sparkles /></div>
-            <div><span className="status-pill">Publishing system ready</span><h3>Ready for the first verified release.</h3><p>Product records support apps, Galaxy Themes, watch faces, wallpapers, digital assets, and utilities—with drafts hidden until publication.</p><Link className="button button-secondary" href="/products/">Explore the catalog</Link></div>
+            <div><span className="status-pill">Active product company</span><h3>Technology and creativity, built together.</h3><p>Every ROAYN product is developed around useful interaction, original creative direction, dependable delivery, and clear support.</p><Link className="button button-secondary" href="/products/">Explore the catalog</Link></div>
           </div>
         </div>
       </section>
 
       <section className="section about-band">
         <div className="shell split-layout wide-gap">
-          <div className="sticky-copy"><Eyebrow>About ROAYN</Eyebrow><h2>Innovation is at our core.</h2><p>ROAYN is a product-focused technology company in formation, bringing software development and creative design into one coherent portfolio.</p><Link className="text-link" href="/about/">Our mission and vision <ArrowRight size={16} /></Link></div>
+          <div className="sticky-copy"><Eyebrow>About ROAYN</Eyebrow><h2>Innovation is at our core.</h2><p>ROAYN LLC is a product-focused technology company bringing software development and creative design into one coherent portfolio.</p><Link className="text-link" href="/about/">Our mission and vision <ArrowRight size={16} /></Link></div>
           <div className="principle-list">
             {principles.map(([number, title, text]) => <article key={number}><span>{number}</span><div><h3>{title}</h3><p>{text}</p></div></article>)}
           </div>
